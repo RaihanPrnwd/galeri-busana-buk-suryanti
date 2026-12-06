@@ -40,15 +40,16 @@
 - **Smart CS Chat Assistant (100% Client-Side)**
   - Widget *Mbak Nadia — Admin Buk Suryanti* tanpa API eksternal; membaca `PRODUCTS` & `STORE_CONFIG` secara dinamis untuk menjawab harga, bahan, ukuran, cara pesan, pengiriman, dilengkapi *Quick Reply Chips*, animasi mengetik, dan fallback langsung ke WhatsApp.
 
-## Daftar Koleksi
+## Daftar Koleksi (12 Produk Kurasi)
 
-| Produk | Kategori | Bahan | Foto Galeri |
-| :--- | :--- | :--- | :---: |
-| **Melina Abaya Dress** | Dress & Abaya | Crinkle Airflow Premium | 1 |
-| **Mukena Lisa Princes** | Mukena | Rayon Silk / Katun Mikro Premium | 4 |
-| **Atasan Motif / Casual** | Atasan | Katun Rayon Premium | 4 |
-| **Celana Mocci** | Celana & Kulot | Scuba / Katun Stretch Premium | 4 |
-| **Kulot Barel** | Celana & Kulot | Linen Crinkle / Katun Twill Ringan | 5 |
+| Kategori | Produk | Bahan Utama |
+| :--- | :--- | :--- |
+| **Dress & Abaya** | Melina Abaya Dress — Lace Brokat Slate | Crinkle Airflow Premium + Lace Brokat Eyelet |
+| **Atasan** | Jaket Blouse Kancing Bunga (Taupe & Deep Navy) | Katun Twill Washed Premium |
+| **Atasan** | Blouse Kerah Peter Pan Tartan (Mocca & Olive) | Katun Flanel Lembut Premium |
+| **Celana & Kulot** | Celana Mocci Balloon (Dark Espresso, Caramel, Navy, Jetblack) | Katun Linen Crinkle Premium |
+| **Celana & Kulot** | Kulot Barel Highwaist (Khaki, Cream, Denim Blue, Black, White) | Semi-Wool / Katun Twill Tailored |
+| **Mukena** | Mukena Lisa Princes Silk 3D (Champagne Gold, Dusty Rose, Jetblack, Ivory) | Silk 3D Embos Import Jumbo + Tas Mutiara |
 
 ## Struktur Proyek
 
